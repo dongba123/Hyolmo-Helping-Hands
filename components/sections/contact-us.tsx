@@ -45,7 +45,7 @@ const ContactSection = () => {
     {
       icon: Phone,
       label: "Phone",
-      value: "+977 9841-XXXXXX",
+      value: "+977 9866419060",
       href: "tel:+9779841000000",
     },
     {
